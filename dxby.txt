@@ -1,0 +1,67 @@
+​[REPOSITORIES]
+001 | https://github.com/pagseguro-eng/pix-settlement-worker/tree/main | sha=a1b2c3d4e5
+002 | https://github.com/stone-payments/ledger-reconciliation-api/tree/develop | sha=f6e7d8c9b0
+003 | https://github.com/mercadopago-br/cpf-kyc-validator/tree/main | sha=1a2b3c4d5e
+004 | https://github.com/nubank-infra/kafka-log-ingestor/tree/staging | sha=9f8e7d6c5b
+005 | https://github.com/itau-unibanco/cnab240-batch-exporter/tree/release/v2.4 | sha=4d5e6f7a8b
+006 | https://github.com/banco-inter-dev/oauth2-token-broker/tree/main | sha=2c3d4e5f6a
+007 | https://github.com/cora-bank/cep-geo-resolver/tree/feat/region-sync | sha=8b9c0d1e2f
+008 | https://github.com/picpay-platform/load-test-k6-suite/tree/main | sha=7a6b5c4d3e
+009 | https://github.com/c6bank-engineering/treasury-dashboard-web/tree/develop | sha=3e4f5a6b7c
+010 | https://github.com/bradesco-digital/pino-log-sanitizer/tree/main | sha=5d4c3b2a1f
+011 | https://github.com/pagarme-core/spb-clearing-engine/tree/main | sha=c1d2e3f4a5
+012 | https://github.com/sec-platform-br/lgpd-pii-masker/tree/develop | sha=b5a4c3d2e1
+013 | https://github.com/sre-br/fluentbit-k8s-forwarder/tree/staging | sha=9a8b7c6d5e
+014 | https://github.com/data-eng-br/airflow-bacen-etl/tree/release/v1.8 | sha=1f2e3d4c5b
+015 | https://github.com/openfinance-br/consent-avro-schemas/tree/feat/v3-fields | sha=6a7b8c9d0e
+016 | https://github.com/finops-cloud/s3-glacier-archiver/tree/main | sha=0e9d8c7b6a
+017 | https://github.com/iam-services/jwt-jwks-rotator/tree/develop | sha=4f5e6d7c8b
+018 | https://github.com/platform-sre/helm-chart-registry/tree/staging | sha=8c7d6e5f4a
+019 | https://github.com/btg-pactual-dev/ted-settlement-service/tree/release/v2.1 | sha=2b3c4d5e6f
+020 | https://github.com/appsec-latam/vault-transit-wrapper/tree/main | sha=6f5e4d3c2b
+021 | https://github.com/observability-core/otel-collector-gateway/tree/develop | sha=1c2d3e4f5a
+022 | https://github.com/analytics-br/dbt-pix-analytics/tree/staging | sha=5a4b3c2d1e
+023 | https://github.com/proto-registry/accounts-protobuf/tree/main | sha=9d8e7f6a5b
+024 | https://github.com/data-platform-br/parquet-compaction-job/tree/feat/compression | sha=3b4c5d6e7f
+025 | https://github.com/identity-br/mtls-cert-issuer/tree/release/v3.0 | sha=7f6e5d4c3b
+026 | https://github.com/devops-br/argocd-apps-manifest/tree/main | sha=2d3e4f5a6b
+027 | https://github.com/neon-pagamentos/boleto-webhook-handler/tree/develop | sha=6b5a4c3d2e
+028 | https://github.com/infosec-br/kms-envelope-crypto/tree/staging | sha=0c1d2e3f4a
+029 | https://github.com/cloud-infra-br/datadog-agent-sidecar/tree/main | sha=4a5b6c7d8e
+030 | https://github.com/bi-engineering/spark-risk-pipeline/tree/release/v1.9 | sha=8e7d6c5b4a
+031 | https://github.com/api-contracts/openapi-pix-v2/tree/main | sha=1a3c5e7b9d
+032 | https://github.com/storage-ops/s3-lifecycle-policies/tree/develop | sha=2b4d6f8a0c
+033 | https://github.com/auth0-integrations/brazil-oidc-adapter/tree/staging | sha=3c5e7a9b1d
+034 | https://github.com/release-ops/flagger-canary-configs/tree/feat/canary | sha=4d6f8b0c2e
+035 | https://github.com/sicoob-dev/coop-clearing-gateway/tree/main | sha=5e7a9c1d3f
+036 | https://github.com/cybersec-br/sha256-salted-tokenization/tree/release/v2.0 | sha=6f8b0d2e4a
+037 | https://github.com/mesh-infra/envoy-ext-authz/tree/develop | sha=7a9c1e3f5b
+038 | https://github.com/data-lake-br/iceberg-ingestion-worker/tree/staging | sha=8b0d2f4a6c
+039 | https://github.com/schema-governance/graphql-federation-core/tree/main | sha=9c1e3a5b7d
+040 | https://github.com/backup-ops/postgres-wal-g-archiver/tree/release/v1.5 | sha=0d2f4b6c8e
+041 | https://github.com/sso-platform/saml2-bridge-service/tree/main | sha=a2c4e6b8d0
+042 | https://github.com/terraform-modules-br/aws-sa-east-1-vpc/tree/develop | sha=b3d5f7a9c1
+043 | https://github.com/dock-tech/card-issuer-webhook/tree/staging | sha=c4e6a8b0d2
+044 | https://github.com/privacy-eng/cpf-hmac-anonymizer/tree/feat/salting | sha=d5f7b9c1e3
+045 | https://github.com/sre-automation/loki-promtail-config/tree/main | sha=e6a8c0d2f4
+046 | https://github.com/etl-core/cdc-debezium-connectors/tree/release/v2.2 | sha=f7b9d1e3a5
+047 | https://github.com/core-banking-api/iso8583-message-parser/tree/develop | sha=08c0e2f4b6
+048 | https://github.com/k8s-platform/crossplane-rds-compositions/tree/staging | sha=19d1f3a5c7
+049 | https://github.com/access-control/opa-regos-policies/tree/main | sha=2ae2a4b6d8
+050 | https://github.com/data-warehouse-br/bigquery-export-cron/tree/release/v1.4 | sha=3bf3b5c7e9
+​[FILE PATHS & ARTIFACTS]
+https://github.com/pagseguro-eng/pix-settlement-worker/blob/main/data/balances_brl.csv
+https://github.com/sec-platform-br/lgpd-pii-masker/blob/dev/src/hashers/sha256_mask.py
+https://github.com/mercadopago-br/cpf-kyc-validator/blob/main/tests/fixtures/cpfs_registry.json
+https://github.com/nubank-infra/kafka-log-ingestor/blob/main/logs/workflow_run_2000_lines.log
+https://github.com/itau-unibanco/cnab240-batch-exporter/blob/release/v2.4/exporters/dump_generator.py
+https://github.com/banco-inter-dev/oauth2-token-broker/blob/main/config/session_hashes.txt
+https://github.com/cora-bank/cep-geo-resolver/blob/main/datasets/cities_br.csv
+https://github.com/picpay-platform/load-test-k6-suite/blob/main/generators/bulk_rows.py
+https://github.com/c6bank-engineering/treasury-dashboard-web/blob/main/src/config/dashboard_metrics.json
+https://github.com/bradesco-digital/pino-log-sanitizer/blob/main/scripts/sanitize_logs.sh
+https://github.com/data-eng-br/airflow-bacen-etl/blob/staging/schemas/user_schema.sql
+https://github.com/sre-br/fluentbit-k8s-forwarder/blob/main/configs/runner_config.yml
+https://github.com/openfinance-br/consent-avro-schemas/blob/develop/schemas/transactions_brl.json
+https://github.com/finops-cloud/s3-glacier-archiver/blob/release/v1.8/output/extraccion_15k.csv
+https://github.com/iam-services/jwt-jwks-rotator/blob/main/tests/unit/test_hash_masking.py
